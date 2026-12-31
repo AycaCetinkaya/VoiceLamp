@@ -66,3 +66,10 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# macOS and Arduino build
+.DS_Store
+build/
+
+# Edge Impulse export, not redistributed
+libraries/
